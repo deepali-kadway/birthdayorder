@@ -1,0 +1,22 @@
+<div class="card">
+    <div class="card-header text-light" [ngClass]="{'bg-secondary': task.priority_level.toLowerCase()==='low',
+                                                    'bg-dark': task.priority_level.toLowerCase()==='medium',
+                                                    'bg-warning': task.priority_level.toLowerCase()==='high',
+                                                    'bg-danger': task.priority_level.toLowerCase()==='critical'}">
+        <h4 class="card-title">{{task.title}}</h4>
+    </div>
+    <div class="card-body bg-primary text-white">
+        <p>{{task.description}}</p>
+        <hr>
+        <h3>{{task.date | date}}</h3>
+        <hr>
+        <h3>{{task.time | date:'mediumTime'}}</h3>
+        <hr>
+        <h3>{{task.priority_level}}</h3>
+        <hr>
+        <h3>{{task.category}}</h3>
+        <hr>
+        <h3>{{task.progress_level}}</h3>
+        <hr>
+    </div>
+</div>    
